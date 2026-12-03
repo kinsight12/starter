@@ -14,21 +14,29 @@ Starter 通过zip 格式发布软件包，本次发布有两个软件包：
 再说一遍：**不要放到C盘上！！**
 
 双击 starter.exe 即可启动，启动后会在屏幕左上角看到Starter的主界面：
+
 ![Start](../img/docs/manual/starter.jpg)
 
  
 ## 快速上手
 
 Starter 主界面由2部分构成，见下图：
+
 ![Main Area](../img/docs/manual/main_area.jpg)
 
 先介绍右边：右边是拖拽区域，鼠标移动到此区域，鼠标指针会变成拖拽的形状：
+
 ![Drag](../img/docs/manual/drag.jpg)
+
 按下鼠标左键，按住不放，就可以把Starter拖动到别的位置。
 如果新位置距离屏幕边缘很近，那么Starter会自动停靠到屏幕边缘：
+
 ![dock](../img/docs/manual/dock.jpg)
+
 屏幕上下左右四边都可以自动停靠。鼠标移过去，Starter 又会自动显示出来：
+
 ![undock](../img/docs/manual/undock.jpg)
+
 平时，我们通常让Starter停靠在屏幕边上，这样把屏幕空间都腾出来，给工作用。
 
 再来看左边，左边区域是个按钮，鼠标左键按下，会弹出应用程序列表：
@@ -36,6 +44,7 @@ Starter 主界面由2部分构成，见下图：
 
 我们第一次运行 Starter时，Starter会默认添加两个程序：Windows资源管理器和记事本。
 鼠标移动到程序图标上时，程序图标会自动高亮，同时显示程序的说明：
+
 ![hover](../img/docs/manual/hover.jpg)
 
 鼠标左键点击程序图标，就会运行这个程序：
@@ -44,77 +53,121 @@ Starter 主界面由2部分构成，见下图：
 
 
 我们详细看一下应用程序列表：
+
 ![proglist](../img/docs/manual/proglist_area.jpg)
+
 多个应用程序，被放入一个组中，组前面的文字是组名称，后面的一排图标是这个组里的应用程序。
 
 
-可以增加新的组：在组名处点鼠标右键，
+可以增加新的组：在组名处点鼠标右键:
+
 ![proglist_menu_add_group](../img/docs/manual/proglist_menu_add_group.jpg)
+
 在弹出的菜单中选择 "增加组"：
+
 ![dlg_add_group](../img/docs/manual/dlg_add_group.jpg)
+
 组名可以自己任意命名，比如，输入 Tools作为新的组名，按确定按钮，就会增加一个新组Tools：
+
 ![add_group_result](../img/docs/manual/add_group_result.jpg)
+
 这个组目前没有任何成员。我们可以把任意一个文件拖拽到这个组内，包括可执行文件、目录、快捷方式、各种文档、图片等等。
 比如，我们想把Windows的计算器程序，放到Tools组中：在C:\Windows\System32 目录下找到 calc.exe ，鼠标左键按下拖拽它：
+
 ![drag_calc](../img/docs/manual/drag_calc_1.jpg)
+
 拖拽到Tools组的程序列表区：
+
 ![drag_calc](../img/docs/manual/drag_calc_2.jpg)
+
 松开鼠标左键，计算机程序就被加到Tool组中了：
+
 ![drag_calc3](../img/docs/manual/drag_calc_3.jpg)
 
 通过增加组、拖拽程序方式，可以非常容易地组织我们的工作台，同类的程序和文档放在一个组内，减少到资源管理器中层层查找的时间，显著提供工作效率，让我们把时间专注在工作内容上，而不是找程序、找文档上。
 
 经过有效组织后，某个用户的程序列表就是这样的：
+
 ![proglist](../img/docs/manual/starter_proglist.jpg)
 
 
 组的顺序可以调整：比如要把Tools组放到Program组的前面，可以在Tools组名的区域按下鼠标左键，向Program组方向拖拽：
+
 ![GroupMove](../img/docs/manual/group_move_1.jpg)
-如果鼠标位置还在本组区域内，则鼠标指针显示为一个红色的禁止标志。当鼠标移动到其它组区域，鼠标指针会变化：
+
+如果鼠标位置还在本组区域内，则鼠标指针显示为一个红色的禁止标志。当鼠标移动到其它组区域，鼠标指针会变化
+：
 ![GroupMove](../img/docs/manual/group_move_2.jpg)
+
 这时松开鼠标左键，组就会被放到新的位置上：
+
 ![GroupMove](../img/docs/manual/group_move_3.jpg)
 
 
 组的背景颜色也可以修改：
 在组名的区域，按鼠标右键，在弹出的菜单中选择 "背景" :
+
 ![GroupBG](../img/docs/manual/group_bg_1.jpg)
+
 会弹出颜色选择对话框：
+
 ![GroupBG](../img/docs/manual/group_bg_2.jpg)
+
 选择一个新的颜色，按确定，组的背景就修改了。
+
 ![GroupBG](../img/docs/manual/group_bg_3.jpg)
+
 
 应用程序的位置可以通过拖拽方式进行任意调整：
 鼠标放在应用程序图标上，左键按下，保持按下状态，向目标位置进行拖拽：
+
 ![AppMove](../img/docs/manual/app_move_1.jpg)
+
 拖拽的方向会出现一根竖线，提示应用程序的新位置。这里演示拖拽到另一个组中：
+
 ![AppMove](../img/docs/manual/app_move_2.jpg)
+
 放开鼠标，应用程序就会被放置到新的位置上：
+
 ![AppMove](../img/docs/manual/app_move_3.jpg)
+
 组内应用程序位置移动，操作方法相同。
+
 
 
 ## 配置选项
 
 在Starter主窗口上，点鼠标右键，在弹出菜单中选择 "选项"：
+
 ![Options](../img/docs/manual/options_1.jpg)
+
 弹出选项界面：
+
 ![Options](../img/docs/manual/options_2.jpg)
+
 里面的选项，介绍如下：
 - 语言：设置界面显示的语言，支持三种：英文、简体中文、繁体中文。更改后界面会立即切换。
+- 
 ![Options](../img/docs/manual/options_3.jpg)
+
 - 背景：设置Starter 主界面的背景色。点击颜色块，会弹出颜色设置窗口进行设置。
 - 图标大小：设置应用程序列表中图标的大小，可以设置大中小三种。
 - 显示组名：勾选，则程序列表中会显示组名。取消勾选，则组名不显示，这样可以节省显示空间，更为简洁。
 - 随系统启动：默认勾选，代表随操作系统启动。取消，则不自动启动。
 - 运行：可以配置一个脚本文件，Starter启动时会自动运行这个脚本文件。通常写一个bat或cmd批处理文件，实现应用程序的批量注入。
 
+
+
 ## 高阶部分
 
 应用列表中，在应用程序的图标上点右键，弹出菜单中选择 "属性"：
+
 ![Options](../img/docs/manual/app_properties_1.jpg)
+
 会显示属性界面：
+
 ![Options](../img/docs/manual/app_properties_2.jpg)
+
 各个属性，介绍如下：
 - 程序：要运行的应用程序，也可以是脚本、文档、图片，各种文件都可以。如果不是可执行的文件或脚本，那么会启动关联的应用程序来打开它。
 支持绝对路径和相对路径。如果是相对路径，那么必须提供工作目录，是相对工作目录的路径。
@@ -133,43 +186,66 @@ Starter 主界面由2部分构成，见下图：
 - 杀掉：Starter退出时，这个被监控的程序也要被强行结束。
 
 应用程序菜单的第二项，是 "定位"：
+
 ![Locate](../img/docs/manual/app_locate_1.jpg)
+
 选择后，会打开应用程序所在的目录，并且选中所指定的程序。
+
 ![Locate](../img/docs/manual/app_locate_2.jpg)
 
 应用程序菜单的第三项，是 "克隆"：
+
 ![Clone](../img/docs/manual/app_clone_1.jpg)
+
 选择后，会在当前程序的右边增加一个程序，这个新程序的初始属性设置与当前程序完全相同。会弹出属性对话框，让你进一步修改：
+
 ![Clone](../img/docs/manual/app_clone_2.jpg)
+
 这个功能，通常用于一个目录下多个程序加入进来，它们共享一些相同的配置参数。或者一个程序有多个版本，仅仅是目录位置不同，参数等信息完全相同或接近。
 
 应用程序菜单的第四项，是 "删除"：
+
 ![Delete](../img/docs/manual/app_delete_1.jpg)
+
 选择后，会直接把这个程序删除掉，没有确认。注意，只是从Starter的程序列表中删除，并没有将这个程序文件从磁盘上删除。
 
 
 ## 其它功能
 
 在程序列表的组名区域，点鼠标右键，弹出菜单的第一项是 "隐藏"：
+
 ![Hide](../img/docs/manual/starter_hide_1.jpg)
+
 选择后，会把程序列表关闭，Starter 主界面恢复至停靠状态。
 
+
 弹出菜单的第二项是 "增加程序"：会在当前鼠标所在的组中，增加一个程序。弹出程序属性窗口，可以自行填写。
+
 ![AddApp](../img/docs/manual/add_app_1.jpg)
+
 
 弹出菜单的第三项是 "增加组"，前面已经介绍过了。
 
+
 弹出菜单的第四项是 "改组名"，选择后，会弹出修改组名的对话框：
+
 ![GroupNameModify](../img/docs/manual/group_name_modify_1.jpg)
+
 输入新的组名，按确定，即可修改。
 
+
 弹出菜单的第五项是 "删除组"，选择后，会弹出删除组的确认对话框：
+
 ![GroupDelete](../img/docs/manual/group_delete_1.jpg)
+
 按确定按钮即可删除，按取消按钮则放弃删除。
 
 
+
 在Starter主界面，点鼠标右键，弹出Starter的主菜单：
+
 ![StarterMenu](../img/docs/manual/starter_menu_1.jpg)
+
 弹出菜单的第一项是 "增加组"：功能与程序列表中的增加组完全相同。如果不小心把程序列表中的组全部都删除掉了，那么就只能通过这里来增加第一个组了。
 
 弹出菜单的第二项是 "选项"，前面已经介绍过。
