@@ -6,7 +6,7 @@
 Starter 通过zip 格式发布软件包，本次发布有两个软件包：
 | 软件包 | 大小 | 说明 |
 | ------ | ---- | ---- |
-| starter_x86.zip | 0.06M  | 适用x86/x64, 支持操作系统winxp和更高版本Windows |
+| starter_x86.zip | 0.07M  | 适用x86/x64, 支持操作系统winxp和更高版本Windows |
 | starter_x64.zip | 0.2M  | 使用x64, 支持操作系统win7和更高版本Windows, 需VC++ 2005 Redistibutable |
 
 下载后，解压，只有一个starter.exe 文件，放到任意一个目录下，如 D:\Programs\Starter\ 目录下即可。

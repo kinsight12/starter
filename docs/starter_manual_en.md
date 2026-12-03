@@ -6,7 +6,7 @@
 Starter is distributed as zip packages. This release includes two packages:
 | Package | Size | Description |
 | ------ | ---- | ---- |
-| starter_x86.zip | 0.06M  | For x86/x64, supports Windows XP and higher version Windows |
+| starter_x86.zip | 0.07M  | For x86/x64, supports Windows XP and higher version Windows |
 | starter_x64.zip | 0.2M  | For x64, supports Windows 7 and higher version Windows, requires VC++ 2005 Redistributable |
 
 After downloading, extract the package. It contains only a single `starter.exe` file. Place it in any directory, for example `D:\Programs\Starter\`.
