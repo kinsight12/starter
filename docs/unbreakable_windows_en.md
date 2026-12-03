@@ -265,3 +265,5 @@ Therefore, Starter is not just an application management tool.
 It is more like a "stable foundation" layer for Windows.
 
 As long as you are still using Windows, and as long as you do not want to be repeatedly tortured by system crashes, you need Starter.
+
+Starter repo： [https://github.com/kinsight12/starter](https://github.com/kinsight12/starter)

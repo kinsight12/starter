@@ -265,3 +265,5 @@ Starter 做的事情，就是把应用软件的安装、卸载、调用过程统一管理起来，让用户从复杂
 它更像是 Windows 的一层“稳定底座”。
 
 只要你还在用 Windows，只要你不想被系统崩溃反复折磨，你就需要 Starter。
+
+Starter 发布地址： [https://github.com/kinsight12/starter](https://github.com/kinsight12/starter)
