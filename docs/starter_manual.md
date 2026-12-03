@@ -40,6 +40,7 @@ Starter 主界面由2部分构成，见下图：
 平时，我们通常让Starter停靠在屏幕边上，这样把屏幕空间都腾出来，给工作用。
 
 再来看左边，左边区域是个按钮，鼠标左键按下，会弹出应用程序列表：
+
 ![proglist](../img/docs/manual/proglist.jpg)
 
 我们第一次运行 Starter时，Starter会默认添加两个程序：Windows资源管理器和记事本。
