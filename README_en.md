@@ -82,7 +82,7 @@ Behind the scenes, Starter quietly does a lot of work, including automatic appli
 | starter_32.zip | 32-bit program | WinXP - Win11 x86/x64 |
 | starter_64.zip | 64-bit program | Win7 - Win11 x64 |
 
-See all versions at [GitHub Releases](https://github.com/kindysung/Starter/releases).
+See all versions at [GitHub Releases](https://github.com/kinsight12/starter/releases).
 Extract `Starter.exe` and run it.
 
 ## Documentation

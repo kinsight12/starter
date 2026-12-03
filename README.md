@@ -79,7 +79,7 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 | starter_32.zip | 32位程序 | WinXP - Win11 x86/x64 |
 | starter_64.zip | 64位程序 | Win7 - Win11 x64 |
 
-所有版本见 [GitHub Releases](https://github.com/kindysung/Starter/releases)。
+所有版本见 [GitHub Releases](https://github.com/kinsight12/starter/releases)。
 解压出 Starter.exe, 运行即可。
 
 
