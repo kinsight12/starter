@@ -1,4 +1,4 @@
-# BBuilding an Unbreakable Windows (Part 2): A Comprehensive Introduction to System Restore Software
+# Building an Unbreakable Windows (Part 2): A Comprehensive Introduction to System Restore Software
 
 In the previous article, "Building an Unbreakable Windows", we proposed a complete system stability solution:
 **A clean system foundation + system restore protection + Starter application management**.
