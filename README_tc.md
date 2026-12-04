@@ -19,7 +19,7 @@
 經歷過這種場景的人，恐怕都心有餘悸，因為重裝的過程太麻煩了。要找可啟動的 U 碟、寫入作業系統的映像、把 C 碟上自己的工作檔案都備份出來、再安裝全新的作業系統、安裝驅動、設定 Windows，工作量更大的是安裝和設定各種自己工作需要的軟體。
 經常要折騰許多天，還未必能恢復到和故障之前完全一樣的狀態。
 
-為了徹底避免這種事情發生，我提出了 **[構建永不崩潰的 Windows](./docs/unbreakable_windows_tc.md)** 這一方案，核心要點如下：
+為了徹底避免這種事情發生，我提出了 **[打造永不崩潰的 Windows](./docs/unbreakable_windows_tc.md)** 這一方案，核心要點如下：
 
 1) 安裝乾淨的 Windows 作業系統以及硬體驅動
 2) 將 Starter.exe 放到 D 碟任意目錄下，設定為隨 Windows 啟動
@@ -87,9 +87,14 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 ## 文件
 
-[構建永不崩潰的 Windows](./docs/unbreakable_windows_tc.md)
-
 [Starter 文件](./docs/starter_manual_tc.md)
+
+[打造永不崩潰的 Windows](./docs/unbreakable_windows_tc.md)
+
+[打造永不崩潰的Windows(二)：系統還原軟體全面介紹](./docs/unbreakable_windows_2_tc.md)
+
+[打造永不崩潰的Windows(三)：Starter核心原理揭秘](./docs/unbreakable_windows_3_tc.md)
+
 
 ## 原始碼
 

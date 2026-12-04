@@ -87,9 +87,15 @@ Extract `Starter.exe` and run it.
 
 ## Documentation
 
+[Starter documentation](./docs/starter_manual_en.md)
+
 [Building an Unbreakable Windows](./docs/unbreakable_windows_en.md)
 
-[Starter documentation](./docs/starter_manual_en.md)
+[Building an Unbreakable Windows (Part 2): A Comprehensive Introduction to System Restore Software](./docs/unbreakable_windows_2_en.md)
+
+[Building an Unbreakable Windows (Part 3): Revealing Starter's Core Principles](./docs/unbreakable_windows_3_en.md)
+
+
 
 ## Source Code
 

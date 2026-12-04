@@ -85,9 +85,13 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 ## 文档
 
+[Starter文档](./docs/starter_manual.md)
+
 [构建永不崩溃的Windows](./docs/unbreakable_windows.md)
 
-[Starter文档](./docs/starter_manual.md)
+[打造永不崩溃的Windows(二)：系统还原软件全面介绍](./docs/unbreakable_windows_2.md)
+
+[打造永不崩溃的Windows(三)：Starter核心原理揭秘](./docs/unbreakable_windows_3.md)
 
 
 ## 源码
