@@ -95,6 +95,7 @@ Extract `Starter.exe` and run it.
 
 [Building an Unbreakable Windows (Part 3): Revealing Starter's Core Principles](./docs/unbreakable_windows_3_en.md)
 
+[Building an Unbreakable Windows (Part 4): With Green, Portable, and Standalone Software, Why Do We Still Need Starter?](./docs/unbreakable_windows_4_en.md)
 
 
 ## Source Code

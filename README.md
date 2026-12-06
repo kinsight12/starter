@@ -93,6 +93,7 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [打造永不崩溃的Windows(三)：Starter核心原理揭秘](./docs/unbreakable_windows_3.md)
 
+[打造永不崩溃的Windows(四)：有了绿化、便携、免安装软件，为什么还需要Starter？](./docs/unbreakable_windows_4.md)
 
 ## 源码
 
