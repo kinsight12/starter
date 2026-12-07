@@ -97,6 +97,8 @@ Extract `Starter.exe` and run it.
 
 [Building an Unbreakable Windows (Part 4): With Green, Portable, and Standalone Software, Why Do We Still Need Starter?](./docs/unbreakable_windows_4_en.md)
 
+[Building an Unbreakable Windows (Part 5): Must Starter Be Used with System Restore Software?](./docs/unbreakable_windows_5_en.md)
+
 
 ## Source Code
 

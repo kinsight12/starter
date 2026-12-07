@@ -95,6 +95,9 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [打造永不崩溃的Windows(四)：有了绿化、便携、免安装软件，为什么还需要Starter？](./docs/unbreakable_windows_4.md)
 
+[打造永不崩溃的Windows(五)：Starter必须搭配系统还原软件吗？](./docs/unbreakable_windows_5.md)
+
+
 ## 源码
 
 暂不开源。

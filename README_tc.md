@@ -95,7 +95,9 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [打造永不崩潰的Windows(三)：Starter核心原理揭秘](./docs/unbreakable_windows_3_tc.md)
 
-[打造永不崩潰的 Windows(四)：有了綠化、便攜、免安裝軟體，為什麼還需要 Starter？](./docs/unbreakable_windows_4_tc.md)
+[打造永不崩潰的Windows(四)：有了綠化、便攜、免安裝軟體，為什麼還需要 Starter？](./docs/unbreakable_windows_4_tc.md)
+
+[打造永不崩潰的Windows(五)：Starter必須搭配系統還原軟體嗎？](./docs/unbreakable_windows_5_tc.md)
 
 
 ## 原始碼
