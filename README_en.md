@@ -99,6 +99,8 @@ Extract `Starter.exe` and run it.
 
 [Building an Unbreakable Windows (Part 5): Must Starter Be Used with System Restore Software?](./docs/unbreakable_windows_5_en.md)
 
+[Starter in Practice (1): Chrome](./docs/practice/starter_practice_1_chrome_en.md)
+
 
 ## Source Code
 

@@ -99,6 +99,8 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [打造永不崩潰的Windows(五)：Starter必須搭配系統還原軟體嗎？](./docs/unbreakable_windows_5_tc.md)
 
+[Starter 實戰(1)：Chrome](./docs/practice/starter_practice_1_chrome_tc.md)
+
 
 ## 原始碼
 
