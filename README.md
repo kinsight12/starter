@@ -99,6 +99,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [Starter 实战(1)：Chrome](./docs/practice/starter_practice_1_chrome.md)
 
+[Starter 实战(2)：Office](./docs/practice/starter_practice_2_office.md)
+
 
 ## 源码
 
