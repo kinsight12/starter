@@ -103,6 +103,8 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [Starter 實戰(2)：Office](./docs/practice/starter_practice_2_office_tc.md)
 
+[Starter 實戰(3)：WPS](./docs/practice/starter_practice_3_wps_tc.md)
+
 
 ## 原始碼
 

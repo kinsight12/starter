@@ -92,7 +92,7 @@ Microsoft Office，是大家常用的办公软件。我们希望操作系统启�
 ![office](./starter_practice_2_office.assets/office_9.jpg)
 
 可以看到，修改的目标都已经实现，桌面上Office 4件套的快捷方式都成功创建。
-至此， install.cmd 修改完毕。
+至此， install.cmd 修改完毕。改好后的文件，放在[这里](./starter_practice_2_office.assets/install.cmd)，供大家参考。
 
 
 ## 三、将Office 放入Starter中

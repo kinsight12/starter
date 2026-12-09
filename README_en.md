@@ -101,7 +101,9 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (1): Chrome](./docs/practice/starter_practice_1_chrome_en.md)
 
-[Starter in Practice (1): Office](./docs/practice/starter_practice_2_office_en.md)
+[Starter in Practice (2): Office](./docs/practice/starter_practice_2_office_en.md)
+
+[Starter in Practice (3): WPS](./docs/practice/starter_practice_3_wps_en.md)
 
 
 ## Source Code

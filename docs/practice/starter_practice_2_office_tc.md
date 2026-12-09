@@ -93,7 +93,7 @@ mshta VBScript:Execute("Set a=CreateObject(""WScript.Shell""):Set b=a.CreateShor
 ![office](./starter_practice_2_office.assets/office_9.jpg)
 
 可以看到，修改的目標都已經實現，桌面上Office 4件套的捷徑都成功建立。
-至此， install.cmd 修改完畢。
+至此， install.cmd 修改完畢。改好後的文件，放在[這裡](./starter_practice_2_office.assets/install.cmd)，供大家參考。
 
 
 ## 三、將Office 放入Starter中

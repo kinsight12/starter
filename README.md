@@ -101,6 +101,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [Starter 实战(2)：Office](./docs/practice/starter_practice_2_office.md)
 
+[Starter 实战(3)：WPS](./docs/practice/starter_practice_3_wps.md)
+
 
 ## 源码
 

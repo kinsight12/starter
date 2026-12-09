@@ -93,7 +93,7 @@ Now right-click the Windows Start button, choose "Run" from the pop-up menu, typ
 ![office](./starter_practice_2_office.assets/office_9.jpg)
 
 You can see that all the modification goals have been achieved, and shortcuts for all four Office applications have been successfully created on the desktop.
-At this point, the modification of install.cmd is complete.
+At this point, the modification of install.cmd is complete. The revised file is placed [here](./starter_practice_2_office.assets/install.cmd) for everyone to reference.
 
 
 ## 3. Putting Office into Starter
