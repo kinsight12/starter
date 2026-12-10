@@ -103,6 +103,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [Starter 实战(3)：WPS](./docs/practice/starter_practice_3_wps.md)
 
+[Starter 实战(4)：Zen浏览器](./docs/practice/starter_practice_4_zen.md)
+
 
 ## 源码
 

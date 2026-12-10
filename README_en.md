@@ -105,6 +105,8 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (3): WPS](./docs/practice/starter_practice_3_wps_en.md)
 
+[Starter in Practice (4): Zen Browser](./docs/practice/starter_practice_4_zen_en.md)
+
 
 ## Source Code
 
