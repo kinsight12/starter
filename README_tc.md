@@ -107,6 +107,8 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [Starter 實戰(4)：Zen Browser](./docs/practice/starter_practice_4_zen_tc.md)
 
+[Starter 實戰(5)：7-Zip](./docs/practice/starter_practice_5_7zip_tc.md)
+
 
 ## 原始碼
 

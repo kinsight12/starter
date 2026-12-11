@@ -107,6 +107,8 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (4): Zen Browser](./docs/practice/starter_practice_4_zen_en.md)
 
+[Starter in Practice (5): 7-Zip](./docs/practice/starter_practice_5_7zip_en.md)
+
 
 ## Source Code
 

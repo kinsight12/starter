@@ -105,6 +105,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [Starter 实战(4)：Zen浏览器](./docs/practice/starter_practice_4_zen.md)
 
+[Starter 实战(5)：7-Zip](./docs/practice/starter_practice_5_7zip.md)
+
 
 ## 源码
 
