@@ -109,6 +109,8 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [Starter 實戰(5)：7-Zip](./docs/practice/starter_practice_5_7zip_tc.md)
 
+[Starter 實戰(6)：WinRAR](./docs/practice/starter_practice_6_winrar_tc.md)
+
 
 ## 原始碼
 

@@ -109,6 +109,8 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (5): 7-Zip](./docs/practice/starter_practice_5_7zip_en.md)
 
+[Starter in Practice (6): WinRAR](./docs/practice/starter_practice_6_winrar_en.md)
+
 
 ## Source Code
 
