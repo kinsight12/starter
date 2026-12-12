@@ -90,7 +90,7 @@ Save the file with PC, ANSI encoding format.
 We double-click to execute this `install.bat` file, and 7-Zip will be injected into the system.
 At this point, the portable version of 7-Zip is ready.
 
-The download links for these two files are here: [7-zip.reg](./starter_practice_5_7Zip.assets/7-zip.reg) and [install.bat](./starter_practice_5_7Zip.assets/install.bat)
+The download links for these two files are here: [7-zip.reg](./starter_practice_5_7zip.assets/7-zip.reg) and [install.bat](./starter_practice_5_7zip.assets/install.bat)
 
 
 
@@ -116,19 +116,19 @@ In this way, when Starter starts with Windows, it will automatically execute the
 We can also drag 7-Zip to the program list of Starter:
 Left-click the main window button of Starter to display the program list:
 
-![starter](./starter_practice_5_7Zip.assets/starter_1.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_1.jpg)
 
 Drag 7zFM.exe from the D:\Programs\7-Zip directory to the program list:
 
-![starter](./starter_practice_5_7Zip.assets/starter_2.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_2.jpg)
 
-![starter](./starter_practice_5_7Zip.assets/starter_3.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_3.jpg)
 
-![starter](./starter_practice_5_7Zip.assets/starter_4.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_4.jpg)
 
 Click the 7-Zip icon to launch and run the 7-Zip file manager software:
 
-![7-Zip](./starter_practice_5_7Zip.assets/7Zip_1.jpg)
+![7-Zip](./starter_practice_5_7zip.assets/7zip_1.jpg)
 
 In this way, every time the operating system starts, the Starter software will automatically run. During its own startup, Starter will automatically run the run.bat file to complete the automatic injection of the 7-Zip software.
 After the operating system finishes loading, the user can see the 7-zip menu item in the right-click pop-up menu in Windows Explorer.

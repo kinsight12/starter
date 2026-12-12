@@ -89,7 +89,7 @@ regsvr32 /s "%mydir%\7-zip.dll"
 我們雙擊執行這個 `install.bat` 文件，就可以把 7-Zip 注入到系統中。
 至此，7-Zip的便攜版就做好了。
 
-這兩個檔案的下載連結，在這裡： [7-zip.reg](./starter_practice_5_7Zip.assets/7-zip.reg) 和 [install.bat](./starter_practice_5_7Zip.assets/install.bat)
+這兩個檔案的下載連結，在這裡： [7-zip.reg](./starter_practice_5_7zip.assets/7-zip.reg) 和 [install.bat](./starter_practice_5_7zip.assets/install.bat)
 
 
 
@@ -115,19 +115,19 @@ call D:\Programs\7-Zip\install.bat
 我們也可以把7-Zip拖拽到 Starter的程序列表中：
 鼠標左鍵點 Starter 的主窗口按鈕，顯示出程序列表：
 
-![starter](./starter_practice_5_7Zip.assets/starter_1.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_1.jpg)
 
 將 D:\Programs\7-Zip 目錄下的 7zFM.exe 拖拽到 程序列表中：
 
-![starter](./starter_practice_5_7Zip.assets/starter_2.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_2.jpg)
 
-![starter](./starter_practice_5_7Zip.assets/starter_3.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_3.jpg)
 
-![starter](./starter_practice_5_7Zip.assets/starter_4.jpg)
+![starter](./starter_practice_5_7zip.assets/starter_4.jpg)
 
 點擊7-Zip的圖標，就會啟動運行 7-Zip 的文件管理器軟件：
 
-![7-Zip](./starter_practice_5_7Zip.assets/7Zip_1.jpg)
+![7-Zip](./starter_practice_5_7zip.assets/7zip_1.jpg)
 
 這樣，每次操作系統啟動過程中會自動運行Starter軟件，Starter在自己啟動過程中會自動運行 run.bat 文件，完成 7-Zip 軟件的自動注入。
 操作系統完成後，用戶在Windows資源管理器中，鼠標右鍵彈出的菜單中就有7-zip的菜單項了。
