@@ -111,6 +111,9 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (6): WinRAR](./docs/practice/starter_practice_6_winrar_en.md)
 
+[Starter Practice (7): Directory Management Magic Tool Q‑Dir](./docs/practice/starter_practice_7_qdir_en.md)
+
+
 
 ## Source Code
 

@@ -109,6 +109,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [Starter 实战(6)：WinRAR](./docs/practice/starter_practice_6_winrar.md)
 
+[Starter 实战(7)：目录管理神器Q-Dir](./docs/practice/starter_practice_7_qdir.md)
+
 
 ## 源码
 
