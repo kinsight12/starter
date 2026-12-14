@@ -1,4 +1,4 @@
-# Starter Practice (7): Directory Management Magic Tool Q‑Dir
+# Starter in Practice (7): Directory Management Magic Tool Q‑Dir
 
 Q‑Dir, also known as Quad Explorer, is a compact and free multi‑pane file manager, well worth putting into your efficiency toolbox.
 

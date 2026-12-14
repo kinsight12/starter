@@ -113,6 +113,8 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [Starter 實戰(7)：目錄管理神器Q‑Dir](./docs/practice/starter_practice_7_qdir_tc.md)
 
+[Starter 實戰(8)：磁盤空間分析利器TreeSizeFree](./docs/practice/starter_practice_8_treesize_tc.md)
+
 
 ## 原始碼
 
