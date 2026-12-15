@@ -113,6 +113,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [Starter 实战(8)：磁盘空间分析利器TreeSizeFree](./docs/practice/starter_practice_8_treesize.md)
 
+[Starter 实战(9)：重复文件清理神器 Krokiet](./docs/practice/starter_practice_9_krokiet.md)
+
 
 ## 源码
 

@@ -115,6 +115,8 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (8): TreeSizeFree—A Powerful Tool for Disk Space Analysis](./docs/practice/starter_practice_8_treesize_en.md)
 
+[Starter in Practice (9): Krokiet—The Ultimate Tool for Cleaning Up Duplicate Files](./docs/practice/starter_practice_9_krokiet_en.md)
+
 
 ## Source Code
 
