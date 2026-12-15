@@ -38,7 +38,7 @@
 
 ![Krokiet](./starter_practice_9_krokiet.assets/krokiet_4.jpg)
 
-默認界面是暗色主題，不習慣的話可以改成淺色主題：點左側"掃描"按鈕上方的齒輪圖標，彈出設置界面，去掉暗色主題前面的打勾即可：
+默認界面是暗色主題，不習慣的話可以改成淺色主題：點左側"掃描"按鈕上方的齒輪圖標，彈出設置界面，去掉暗色主題前面的打勾、按"保存"按鈕即可：
 
 ![Krokiet](./starter_practice_9_krokiet.assets/krokiet_5.jpg)
 

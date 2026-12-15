@@ -38,7 +38,7 @@ We double-click `krokiet_winit_software.bat`，`Krokiet`The main interface is sh
 
 ![Krokiet](./starter_practice_9_krokiet.assets/krokiet_4.jpg)
 
-The default interface uses a dark theme. If you're not used to it, you can switch to a light theme: Click the gear icon above the "Scan" button on the left to open the settings menu, then uncheck the box next to "Dark Theme":
+The default interface uses a dark theme. If you're not used to it, you can switch to a light theme: Click the gear icon above the "Scan" button on the left to open the settings menu, then uncheck the box next to "Dark Theme", press "Save" button:
 
 ![Krokiet](./starter_practice_9_krokiet.assets/krokiet_5.jpg)
 
