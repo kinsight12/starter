@@ -119,7 +119,7 @@ Krokiet主界面，可以劃分為5個區域，用序號標註，見下圖：
 
 ![Krokiet](./starter_practice_9_krokiet.assets/krokiet_16.jpg)
 
-重新操作系統，讓還原軟件清除`krokiet`的信息。再次進入系統後，在Starter中點擊 `krokiet`, 看是否可以正常運行，並且之前的配置信息都被正確恢復回來了。
+重启操作系統，讓還原軟件清除`krokiet`的信息。再次進入系統後，在Starter中點擊 `krokiet`, 看是否可以正常運行，並且之前的配置信息都被正確恢復回來了。
 
 
 ------

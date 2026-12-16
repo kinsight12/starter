@@ -119,7 +119,7 @@ Once you've finished configuring the settings, click the "Apply" button, close t
 
 ![Krokiet](./starter_practice_9_krokiet.assets/krokiet_16.jpg)
 
-Reinstall the operating system and let the recovery software perform a clean wipe.`krokiet`information. After logging back into the system, click in Starter `krokiet`, to see if it runs normally and if the previous configuration settings have been correctly restored.
+Reboot the operating system and let the recovery software perform a clean wipe.`krokiet`information. After logging back into the system, click in Starter `krokiet`, to see if it runs normally and if the previous configuration settings have been correctly restored.
 
 
 ------
