@@ -117,6 +117,8 @@ Extract `Starter.exe` and run it.
 
 [Starter in Practice (9): Krokiet—The Ultimate Tool for Cleaning Up Duplicate Files](./docs/practice/starter_practice_9_krokiet_en.md)
 
+[Start in Practice (10): HxD Hex Editor](./docs/practice/starter_practice_10_hxd_en.md)
+
 
 ## Source Code
 

@@ -117,6 +117,8 @@ Starter 在背後，默默做了大量工作，實現應用程式的自動注入
 
 [Starter 實戰(9)：重複文件清理神器 Krokiet](./docs/practice/starter_practice_9_krokiet_tc.md)
 
+[Starter 實戰(10)：十六進制編輯器HxD](./docs/practice/starter_practice_10_hxd_tc.md)
+
 
 ## 原始碼
 
