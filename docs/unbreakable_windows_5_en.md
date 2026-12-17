@@ -1,4 +1,4 @@
-# # Building an Unbreakable Windows (Part 5): Must Starter Be Used with System Restore Software?
+# Building an Unbreakable Windows (Part 5): Must Starter Be Used with System Restore Software?
 
 Since the "# Building an Unbreakable Windows" series reached its fourth article, the most common type of question received in the background has been:
 

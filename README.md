@@ -97,6 +97,8 @@ Starter在背后，默默做了大量工作，实现应用程序的自动注入�
 
 [打造永不崩溃的Windows(五)：Starter必须搭配系统还原软件吗？](./docs/unbreakable_windows_5.md)
 
+[打造永不崩溃的Windows(六)：现在就动手，别等系统崩了才追悔莫及](./docs/unbreakable_windows_6.md)
+
 [Starter 实战(1)：Chrome](./docs/practice/starter_practice_1_chrome.md)
 
 [Starter 实战(2)：Office](./docs/practice/starter_practice_2_office.md)
